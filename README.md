@@ -10,6 +10,18 @@ business applications, CRM systems, e-commerce,
 mobile applications, desktop applications and
 functional quality assurance.
 
+## Professional QA Case Study Documentation
+
+| Documentation | Core Competencies |
+|---|---|
+| [CRM Application Testing](crm-testing.md) | CRM, Salesforce, Zoho, business workflow validation |
+| [E-commerce Testing](ecommerce-testing.md) | Product catalog, shopping cart, checkout, order processing |
+| [Mobile Application Testing](mobile-application-testing.md) | APK testing, mobile functionality, device compatibility |
+| [Desktop Application Testing](desktop-application-testing.md) | Desktop functionality, business workflows, data validation |
+| [UI/UX Testing](ui-ux-testing.md) | Usability, responsive design, cross-browser testing |
+| [Manual and Regression Testing](manual-regression-testing.md) | Test planning, test execution, defect lifecycle management |
+| [Testing Challenges](testing-challenges.md) | Root cause analysis, troubleshooting, defect investigation |
+
 ## Business Domains
 
 - Customer Relationship Management (CRM)
